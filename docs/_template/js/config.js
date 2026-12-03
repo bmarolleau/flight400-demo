@@ -31,11 +31,11 @@
  *                        reactUrl = 'http://localhost:' + devPort
  *
  * tracks        Optional. Array of track slugs to display, in order.
- *               Omit this field entirely to show all 8 tracks (the default).
+ *               Omit this field entirely to show all 9 tracks (the default).
  *               When provided, this list completely replaces the default —
  *               only the specified tracks will load, in the order given.
  *               Valid slugs: 'setup', 'track-1', 'track-2', 'track-3',
- *                            'track-4', 'track-5', 'track-6', 'track-7'
+ *                            'track-4', 'track-5', 'track-6', 'track-7', 'track-8'
  *               Example (show only setup + tracks 1, 3, 4):
  *                 tracks: ['setup', 'track-1', 'track-3', 'track-4']
  *
@@ -75,7 +75,7 @@ window.FLIGHT400_CONFIG = {
     {
       time:    '0:30 – 2:00',
       title:   'Hands-On Exercises',
-      bullets: ['Self-select your track (Exercises 1–7)', 'Instructors available for questions', 'Independent exploration']
+      bullets: ['Self-select your track (Exercises 1–8)', 'Instructors available for questions', 'Independent exploration']
     }
   ],
 
@@ -94,6 +94,6 @@ window.FLIGHT400_CONFIG = {
   ],
 
   // tracks: ['setup', 'track-1', 'track-3', 'track-4']
-  // ↑ Uncomment and edit to show only specific tracks. Omit to show all 8.
+  // ↑ Uncomment and edit to show only specific tracks. Omit to show all 9.
 
 };
