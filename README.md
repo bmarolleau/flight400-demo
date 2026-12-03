@@ -909,7 +909,7 @@ Once you finish playing around with the React app, ask Bob to stop it:
 
 ---
 
-## Exercise 8 — Flight REST API on IBM i
+## Exercise 8 — Expose Flight Data as a REST API
 
 ### 1. Overview and purpose
 
