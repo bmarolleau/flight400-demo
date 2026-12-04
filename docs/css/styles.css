@@ -11,7 +11,7 @@
   --muted:     #8b92a8;
   --radius:    16px;
 
-  /* ── Per-track colors (Setup + 7 exercises) ── */
+  /* ── Per-track colors (Setup + 8 exercises) ── */
   --c0: #0057B8;  /* Setup  — IBM Blue      */
   --c1: #0e7490;  /* Ex 1   — Teal          */
   --c2: #1a7a4a;  /* Ex 2   — Green         */
@@ -20,6 +20,7 @@
   --c5: #7c3aed;  /* Ex 5   — Indigo        */
   --c6: #be185d;  /* Ex 6   — Pink          */
   --c7: #c2550a;  /* Ex 7   — Orange        */
+  --c8: #65a30d;  /* Ex 8   — Lime          */
 
   /* ── Per-track glow ── */
   --glow-0: rgba(0,87,184,0.18);       --glow-0-shadow: rgba(0,87,184,0.12);
@@ -30,6 +31,7 @@
   --glow-5: rgba(124,58,237,0.18);     --glow-5-shadow: rgba(124,58,237,0.12);
   --glow-6: rgba(190,24,93,0.18);      --glow-6-shadow: rgba(190,24,93,0.12);
   --glow-7: rgba(194,85,10,0.18);      --glow-7-shadow: rgba(194,85,10,0.12);
+  --glow-8: rgba(101,163,13,0.18);      --glow-8-shadow: rgba(101,163,13,0.12);
 
   /* ── Surface & glass ── */
   --surface-glass: rgba(28,31,38,0.72);
@@ -68,6 +70,7 @@
   --glow-5-shadow: rgba(124,58,237,0.08);
   --glow-6-shadow: rgba(190,24,93,0.08);
   --glow-7-shadow: rgba(194,85,10,0.08);
+  --glow-8-shadow: rgba(101,163,13,0.08);
 
   --surface-glass: rgba(255,255,255,0.80);
   --border-subtle: rgba(0,0,0,0.06);
@@ -367,6 +370,7 @@ pre, code, kbd, samp {
 .bubble-card.track-5.bubble-in { border-left-color: var(--c5); }
 .bubble-card.track-6.bubble-in { border-left-color: var(--c6); }
 .bubble-card.track-7.bubble-in { border-left-color: var(--c7); }
+.bubble-card.track-8.bubble-in { border-left-color: var(--c8); }
 
 .bubble-card:not(.open):hover {
   transform: translateY(-4px) scale(1);
@@ -380,6 +384,7 @@ pre, code, kbd, samp {
 .bubble-card.track-5:not(.open):hover { box-shadow: 0 0 0 1px var(--glow-5), 0 12px 40px var(--glow-5-shadow), 0 4px 24px rgba(0,0,0,0.45); }
 .bubble-card.track-6:not(.open):hover { box-shadow: 0 0 0 1px var(--glow-6), 0 12px 40px var(--glow-6-shadow), 0 4px 24px rgba(0,0,0,0.45); }
 .bubble-card.track-7:not(.open):hover { box-shadow: 0 0 0 1px var(--glow-7), 0 12px 40px var(--glow-7-shadow), 0 4px 24px rgba(0,0,0,0.45); }
+.bubble-card.track-8:not(.open):hover { box-shadow: 0 0 0 1px var(--glow-8), 0 12px 40px var(--glow-8-shadow), 0 4px 24px rgba(0,0,0,0.45); }
 
 .bubble-card.open { cursor: default; transform: none; box-shadow: 0 4px 24px rgba(0,0,0,0.38); }
 
@@ -402,6 +407,7 @@ pre, code, kbd, samp {
 .track-5 .card-icon { background: rgba(124,58,237,0.18);  box-shadow: inset 0 0 0 1px rgba(124,58,237,0.25);  }
 .track-6 .card-icon { background: rgba(190,24,93,0.18);   box-shadow: inset 0 0 0 1px rgba(190,24,93,0.25);   }
 .track-7 .card-icon { background: rgba(180,83,9,0.18);    box-shadow: inset 0 0 0 1px rgba(180,83,9,0.25);    }
+.track-8 .card-icon { background: rgba(101,163,13,0.18); box-shadow: inset 0 0 0 1px rgba(101,163,13,0.25); }
 .card-icon svg { width: 30px; height: 30px; display: block; }
 
 .card-text { flex: 1; min-width: 0; }
@@ -418,6 +424,7 @@ pre, code, kbd, samp {
 .track-5 .card-label { color: var(--c5); }
 .track-6 .card-label { color: var(--c6); }
 .track-7 .card-label { color: var(--c7); }
+.track-8 .card-label { color: var(--c8); }
 
 .card-title { font-size: 1.2rem; font-weight: 800; color: var(--text); margin-bottom: 6px; line-height: 1.3; }
 .card-desc  { font-size: 0.88rem; color: var(--muted); line-height: 1.6; }
@@ -439,6 +446,7 @@ pre, code, kbd, samp {
 .track-5 .card-tag { border-color: rgba(124,58,237,0.40);  color: #b49dfa; background: rgba(124,58,237,0.10);  }
 .track-6 .card-tag { border-color: rgba(190,24,93,0.40);   color: #f472b6; background: rgba(190,24,93,0.10);   }
 .track-7 .card-tag { border-color: rgba(180,83,9,0.40);    color: #fbbf24; background: rgba(180,83,9,0.10);    }
+.track-8 .card-tag { border-color: rgba(101,163,13,0.40); color: #bef264; background: rgba(101,163,13,0.10); }
 
 .card-chevron {
   width: 40px; height: 40px; flex-shrink: 0;
@@ -496,6 +504,7 @@ pre, code, kbd, samp {
 .track-5 .uc-num { background: var(--c5); }
 .track-6 .uc-num { background: var(--c6); }
 .track-7 .uc-num { background: var(--c7); }
+.track-8 .uc-num { background: var(--c8); }
 .uc-title { font-size: 0.92rem; font-weight: 700; color: var(--text); flex: 1; line-height: 1.4; }
 .uc-arrow { color: var(--muted); flex-shrink: 0; transition: transform 250ms var(--ease-gentle); }
 .uc-arrow svg { width: 14px; height: 14px; display: block; }
@@ -527,6 +536,7 @@ pre, code, kbd, samp {
 .track-5 .step-num { background: var(--c5); }
 .track-6 .step-num { background: var(--c6); }
 .track-7 .step-num { background: var(--c7); }
+.track-8 .step-num { background: var(--c8); }
 .step-body { flex: 1; min-width: 0; }
 .step-title { font-size: 0.82rem; font-weight: 700; color: var(--text); margin-bottom: 4px; line-height: 1.4; }
 .step-desc  { font-size: 0.78rem; color: var(--muted); line-height: 1.55; margin-bottom: 10px; }
