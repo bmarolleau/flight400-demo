@@ -127,12 +127,12 @@
   //   3. Skip with a console warning if both fail.
   //
   // Track list: use config.tracks if provided (exact replacement of the
-  // default list — no merging). Otherwise load all 9 default tracks.
+  // default list — no merging). Otherwise load all 8 default tracks.
   //
   // window.FLIGHT400_TRACK_PREFIX is retained for backwards compatibility
   // but is superseded by the local-override mechanism above.
 
-  var DEFAULT_TRACK_SLUGS = ['setup', 'track-1', 'track-2', 'track-3', 'track-4', 'track-5', 'track-6', 'track-7', 'track-8'];
+  var DEFAULT_TRACK_SLUGS = ['setup', 'track-1', 'track-2', 'track-3', 'track-4', 'track-5', 'track-6', 'track-7'];
   var cfgTracks = (window.FLIGHT400_CONFIG || {}).tracks;
   var TRACK_SLUGS = (cfgTracks && cfgTracks.length) ? cfgTracks : DEFAULT_TRACK_SLUGS;
 
